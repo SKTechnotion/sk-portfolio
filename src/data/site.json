@@ -1,0 +1,136 @@
+{
+  "brand": "SHILPESH.DEV",
+  "name": "Shilpesh K. Patel",
+  "firstName": "Shilpesh",
+  "title": "Senior Full Stack Developer",
+  "experience": "10+ Years",
+  "location": "Navsari, Gujarat, India",
+  "email": "patelshilpesh_22@yahoo.com",
+  "phone": "+91 97379 70879",
+  "phoneHref": "+919737970879",
+  "linkedin": "https://www.linkedin.com/in/shilpesh-patel-222776114/",
+  "resume": "/Shilpesh-K-Patel-Resume.pdf",
+  "availability": "Available for Senior Engineering Opportunities",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "#home"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Skills",
+      "href": "#skills"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    },
+    {
+      "label": "Projects",
+      "href": "#projects"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "HELLO, I'M SHILPESH PATEL",
+    "heading": "Building Digital Products That Make Ideas Work.",
+    "subheading": "Senior Full Stack Developer with 10+ years of experience building scalable web applications, cross-platform mobile products, enterprise solutions, and AI-powered experiences.",
+    "technologies": [
+      "Angular",
+      "Ionic",
+      "React",
+      "React Native",
+      "Node.js",
+      "ASP.NET Core",
+      "TypeScript"
+    ],
+    "stats": [
+      {
+        "value": "10+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "Full Stack",
+        "label": "Web \u00b7 Mobile \u00b7 Enterprise"
+      },
+      {
+        "value": "AI Ready",
+        "label": "Voice & Video Products"
+      }
+    ],
+    "facts": [
+      {
+        "icon": "sparkles",
+        "label": "Available for Senior Engineering Opportunities"
+      },
+      {
+        "icon": "map",
+        "label": "Based in Navsari, Gujarat, India"
+      },
+      {
+        "icon": "clock",
+        "label": "10+ Years of Development Experience"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Me",
+    "heading": "Engineering Ideas Into Real-World Products.",
+    "paragraphs": [
+      "I am a Full Stack Developer with more than a decade of experience developing web applications, mobile applications, enterprise systems, and business automation solutions.",
+      "My experience covers frontend engineering, backend development, API architecture, database design, cloud integrations, payment systems, and AI-powered applications.",
+      "I enjoy solving complex engineering challenges and transforming business requirements into reliable, scalable software products.",
+      "I have worked across multiple domains, collaborating with teams to design, develop, deploy, and maintain production-ready applications."
+    ],
+    "highlights": [
+      {
+        "icon": "award",
+        "title": "10+ Years of Experience",
+        "text": "A decade of shipping production software across web, mobile, and enterprise."
+      },
+      {
+        "icon": "layers",
+        "title": "Full Stack Engineering",
+        "text": "Frontend, backend, APIs, databases, and deployment handled end to end."
+      },
+      {
+        "icon": "devices",
+        "title": "Web & Mobile Development",
+        "text": "Responsive web apps and cross-platform iOS & Android products."
+      },
+      {
+        "icon": "building",
+        "title": "Enterprise Applications",
+        "text": "ERP modules, accounting, payroll, inventory, and business automation."
+      },
+      {
+        "icon": "sparkles",
+        "title": "AI Integration",
+        "text": "AI-powered voice, video, and real-time product experiences."
+      },
+      {
+        "icon": "rocket",
+        "title": "End-to-End Product Development",
+        "text": "From architecture and UX to launch, monitoring, and optimization."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Let's build something that works.",
+    "text": "I'm open to senior full stack, Angular, Ionic, React, and React Native opportunities, as well as consulting and freelance engagements with teams worldwide.",
+    "availabilityNote": "Based in Gujarat, India \u2014 working with teams across time zones."
+  },
+  "footer": {
+    "tagline": "Scalable web, mobile, enterprise, and AI-powered products.",
+    "copyright": "Shilpesh K. Patel"
+  },
+  "profileImage": "/profile.jpg",
+  "secondaryEmail": "patel1536@gmail.com"
+}

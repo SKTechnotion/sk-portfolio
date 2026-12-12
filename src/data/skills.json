@@ -1,0 +1,107 @@
+{
+  "groups": [
+    {
+      "id": "frontend",
+      "label": "Frontend Development",
+      "icon": "code",
+      "blurb": "Designing and shipping fast, accessible, production-grade interfaces.",
+      "skills": [
+        { "name": "Angular", "slug": "angular" },
+        { "name": "Ionic", "slug": "ionic" },
+        { "name": "React.js", "slug": "react" },
+        { "name": "React Native", "slug": "react" },
+        { "name": "Next.js", "slug": "nextdotjs" },
+        { "name": "JavaScript", "slug": "javascript" },
+        { "name": "TypeScript", "slug": "typescript" },
+        { "name": "HTML5", "slug": "html5" },
+        { "name": "CSS3", "slug": "css" },
+        { "name": "SCSS", "slug": "sass" },
+        { "name": "Tailwind CSS", "slug": "tailwindcss" },
+        { "name": "Material UI", "slug": "mui" }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "Backend Development",
+      "icon": "server",
+      "blurb": "Secure APIs, clean architecture, and dependable server-side systems.",
+      "skills": [
+        { "name": "Node.js", "slug": "nodedotjs" },
+        { "name": "Express.js", "slug": "express" },
+        { "name": "ASP.NET Core", "slug": "dotnet" },
+        { "name": "ASP.NET MVC", "slug": "dotnet" },
+        { "name": "Deno", "slug": "deno" },
+        { "name": "REST APIs", "slug": "swagger" }
+      ]
+    },
+    {
+      "id": "databases",
+      "label": "Databases",
+      "icon": "database",
+      "blurb": "Relational and document data modelling with performance in mind.",
+      "skills": [
+        { "name": "PostgreSQL", "slug": "postgresql" },
+        { "name": "MySQL", "slug": "mysql" },
+        { "name": "MongoDB", "slug": "mongodb" },
+        { "name": "SQL Server", "slug": "microsoftsqlserver" },
+        { "name": "Supabase", "slug": "supabase" }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile & Cross Platform",
+      "icon": "smartphone",
+      "blurb": "One codebase, native-grade experiences on every screen.",
+      "skills": [
+        { "name": "Ionic", "slug": "ionic" },
+        { "name": "Capacitor", "slug": "capacitor" },
+        { "name": "React Native", "slug": "react" },
+        { "name": "Electron", "slug": "electron" },
+        { "name": "Android", "slug": "android" },
+        { "name": "iOS", "slug": "apple" }
+      ]
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & DevOps",
+      "icon": "cloud",
+      "blurb": "Shipping, scaling, and monitoring software in production.",
+      "skills": [
+        { "name": "AWS", "slug": "amazonwebservices" },
+        { "name": "Firebase", "slug": "firebase" },
+        { "name": "Docker", "slug": "docker" },
+        { "name": "CI/CD", "slug": "githubactions" },
+        { "name": "Supabase Edge Functions", "slug": "supabase" },
+        { "name": "Production Deployment", "slug": "vercel" }
+      ]
+    },
+    {
+      "id": "integrations",
+      "label": "Integrations & Advanced Technologies",
+      "icon": "cpu",
+      "blurb": "Payments, identity, real-time media, and AI woven into products.",
+      "skills": [
+        { "name": "Stripe Connect", "slug": "stripe" },
+        { "name": "RevenueCat", "slug": "revenuecat" },
+        { "name": "Tavus", "slug": "tavus" },
+        { "name": "Pipecat", "slug": "pipecat" },
+        { "name": "ElevenLabs", "slug": "elevenlabs" },
+        { "name": "Daily.co", "slug": "daily" },
+        { "name": "Firebase Cloud Messaging", "slug": "firebase" },
+        { "name": "WebSockets", "slug": "socketdotio" },
+        { "name": "Google Maps", "slug": "googlemaps" },
+        { "name": "Microsoft Azure AD / MSAL", "slug": "microsoftazure" },
+        { "name": "Microsoft Intune SDK", "slug": "microsoft" }
+      ]
+    }
+  ],
+  "expertise": [
+    "Role-Based Access Control",
+    "Multi-Tenant Architecture",
+    "Payment Workflows",
+    "Real-Time Notifications",
+    "API Security",
+    "Database Optimization",
+    "PDF Generation"
+  ]
+}

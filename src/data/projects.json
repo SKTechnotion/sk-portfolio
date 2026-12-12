@@ -1,0 +1,244 @@
+[
+  {
+    "id": "growo",
+    "title": "Growo – AI & Live Coaching Marketplace",
+    "category": "Code Alchemy",
+    "icon": "audio",
+    "tagline": "AI-powered coaching platform with real-time video and voice.",
+    "description": "Built 30+ Supabase Edge Functions with Deno and TypeScript for booking, authentication, scheduling, and real-time state synchronization. Integrated Tavus video replicas, ElevenLabs voice capabilities, and Daily.co WebRTC for interactive AI coaching sessions. Implemented Stripe Connect coach payouts and platform fee workflows, RevenueCat subscription synchronization, booking/rescheduling logic, and referral tracking. Applied PostgreSQL Row Level Security, idempotent webhook handling, and transactional database routines.",
+    "highlights": [
+      "30+ Supabase Edge Functions with Deno and TypeScript",
+      "Tavus video replicas and ElevenLabs voice capabilities",
+      "Daily.co WebRTC for interactive AI coaching",
+      "Stripe Connect payouts and RevenueCat subscriptions"
+    ],
+    "stack": [
+      "Supabase",
+      "Deno",
+      "TypeScript",
+      "Tavus",
+      "ElevenLabs",
+      "Daily.co",
+      "Stripe Connect",
+      "RevenueCat",
+      "PostgreSQL"
+    ],
+    "featured": true,
+    "live": "https://app.growo.me/",
+    "playStore": "https://play.google.com/store/apps/details?id=com.app.growo&pcampaignid=web_share",
+    "screenshot": "/projects/growo.png",
+    "image": "/projects/growo.png"
+  },
+  {
+    "id": "enterprise-task",
+    "title": "Enterprise Task & Workforce Management ERP (Cubikle / Alchemy ToDo)",
+    "category": "Code Alchemy",
+    "icon": "boxes",
+    "tagline": "Unified Angular/Ionic ERP for web, desktop, and mobile.",
+    "description": "Developed a unified Angular and Ionic application for web, desktop (Electron), and mobile (Capacitor), supported by reusable components and centralized state management. Built Node.js/TypeScript APIs with MongoDB, dynamic RBAC, tenant-level permissions, encrypted request/response middleware, and scheduled jobs. Delivered task boards, timesheets, invoicing, expenses, leave approvals, payroll planning, real-time collaboration, notifications, and PDF reports.",
+    "highlights": [
+      "Unified Angular and Ionic application for web, desktop, and mobile",
+      "Reusable components and centralized state management",
+      "Node.js/TypeScript APIs with MongoDB",
+      "Dynamic RBAC and tenant-level permissions",
+      "Task boards, timesheets, invoicing, and payroll planning"
+    ],
+    "stack": [
+      "Angular",
+      "Ionic",
+      "Capacitor",
+      "Node.js",
+      "TypeScript",
+      "MongoDB",
+      "RBAC"
+    ],
+    "featured": true,
+    "live": "https://cubikle.app/",
+    "playStore": "",
+    "screenshot": "/projects/enterprise-task.png",
+    "image": "/projects/enterprise-task.png"
+  },
+  {
+    "id": "eprintit",
+    "title": "ePRINTit SaaS – Enterprise Cloud Printing Solution",
+    "category": "Code Alchemy",
+    "icon": "calculator",
+    "tagline": "Modernized enterprise cloud printing platform.",
+    "description": "Modernized the application using Angular Standalone Components and Capacitor. Integrated Microsoft Intune SDK and Azure AD (MSAL) for enterprise SSO, device policies, and data protection. Implemented document ingestion from Google Drive, OneDrive, Dropbox, Box, and email attachments, plus printer discovery and secure QR-based print release.",
+    "highlights": [
+      "Angular Standalone Components and Capacitor",
+      "Microsoft Intune SDK and Azure AD (MSAL) for SSO",
+      "Document ingestion from Google Drive, OneDrive, Dropbox, Box",
+      "Secure QR-based print release"
+    ],
+    "stack": [
+      "Angular",
+      "Standalone Components",
+      "Capacitor",
+      "Microsoft Intune",
+      "Azure AD",
+      "SSO"
+    ],
+    "featured": true,
+    "live": "",
+    "playStore": "https://play.google.com/store/apps/details?id=com.eprintitsaas.mobile&pcampaignid=web_share",
+    "screenshot": "/projects/eprintit.png",
+    "image": "/projects/eprintit.png"
+  },
+  {
+    "id": "sos-life-saver",
+    "title": "SOS Life Saver – Emergency Response & Dispatch Ecosystem",
+    "category": "Personal Project",
+    "icon": "smartphone",
+    "tagline": "React Native emergency-alert app with GPS SOS alerts.",
+    "description": "Developed a React Native emergency‑alert app with GPS‑based SOS alerts and push notifications using Firebase Cloud Messaging and Notifee. Built a Next.js administrative dashboard with Google Maps and a Node.js/Express, MongoDB backend for incident management and provider coordination.",
+    "highlights": [
+      "React Native emergency‑alert app with GPS‑based SOS alerts",
+      "Firebase Cloud Messaging and Notifee for push notifications",
+      "Next.js administrative dashboard with Google Maps",
+      "Node.js/Express and MongoDB backend for incident management"
+    ],
+    "stack": [
+      "React Native",
+      "Firebase Cloud Messaging",
+      "Notifee",
+      "Next.js",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Google Maps"
+    ],
+    "featured": false,
+    "live": "",
+    "playStore": "https://play.google.com/store/apps/details?id=sosapp.sos&pcampaignid=web_share",
+    "screenshot": "/projects/sos-life-saver.png",
+    "image": "/projects/sos-life-saver.png"
+  },
+  {
+    "id": "mnh-panels",
+    "title": "MNH PVC Panels – B2B/B2C Catalog & CMS Platform",
+    "category": "Personal Project",
+    "icon": "calculator",
+    "tagline": "SEO‑focused product catalog and CMS platform.",
+    "description": "Built an SEO‑focused Next.js/TypeScript product catalog and an admin CMS for content, dealer applications, and quotation inquiries. Developed Node.js/Express services for video processing, visitor analytics, Redux Toolkit state management, and Swagger‑documented APIs.",
+    "highlights": [
+      "SEO‑focused Next.js/TypeScript product catalog",
+      "Admin CMS for content, dealer applications, and quotes",
+      "Node.js/Express services for video processing and analytics",
+      "Redux Toolkit state management and Swagger‑documented APIs"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Redux Toolkit",
+      "Swagger"
+    ],
+    "featured": false,
+    "live": "https://mnhpvcpanels.com/",
+    "playStore": "",
+    "screenshot": "/projects/mnh-panels.png",
+    "image": "/projects/mnh-panels.png"
+  },
+  {
+    "id": "patel-gas-plants",
+    "title": "Patel Gas Plants – Industrial Catalog & Billing Portal",
+    "category": "Enterprise",
+    "icon": "boxes",
+    "tagline": "Industrial gas plant catalog with admin invoicing and ledger management.",
+    "description": "Web platform for Patel Gas Plants showcasing PSA Nitrogen, Oxygen, and Hydrogen generation plants, air/gas dryers, filtration systems, and quote inquiries, paired with an admin portal where users create invoices and check ledgers.",
+    "highlights": [
+      "Product catalog for gas plants, air/gas dryers, and filtration systems",
+      "Technical quote and customer inquiry workflows",
+      "Admin portal (/admin) for creating and managing invoices",
+      "Ledger tracking and account balance checks"
+    ],
+    "stack": [
+      "Ionic",
+      "React",
+      "ASP.NET Core",
+      "SQL Server"
+    ],
+    "featured": false,
+    "live": "https://patelgasplants.in/",
+    "admin": "https://patelgasplants.in/admin",
+    "playStore": "",
+    "screenshot": "/projects/patel-gas-plants.png",
+    "image": "/projects/patel-gas-plants.png"
+  },
+  {
+    "id": "vasant-motors-website",
+    "title": "Vasant Motors Website",
+    "category": "Enterprise",
+    "icon": "globe",
+    "tagline": "Website for Vasant Motors.",
+    "description": "Official website for Vasant Motors providing information about services, inventory, and contact details. Also available as a mobile app.",
+    "highlights": [
+      "Showcases services and inventory",
+      "Contact and location details",
+      "Responsive design for mobile and desktop"
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "React",
+      "Node.js"
+    ],
+    "featured": false,
+    "live": "https://vasantmotors.co.in/",
+    "playStore": "https://play.google.com/store/apps/details?id=com.app.vasantmotors&pcampaignid=web_share",
+    "screenshot": "/projects/vasant-motors-website.png",
+    "image": "/projects/vasant-motors-website.png"
+  },
+  {
+    "id": "turf-booking",
+    "title": "Turf & Sports Venue Booking Platform",
+    "category": "Code Alchemy",
+    "icon": "radio",
+    "tagline": "Slot‑booking engine with hold locks and venue‑owner tools.",
+    "description": "Designed a slot‑booking engine with hold locks to prevent double bookings and delivered venue‑owner tools for amenities, pricing, operating hours, and schedules. Implemented payment, cancellation/refund, payout‑request, WebSocket, and push‑notification workflows.",
+    "highlights": [
+      "Slot‑booking engine with hold locks",
+      "Venue‑owner tools for amenities, pricing, and schedules",
+      "Payment, cancellation/refund, and payout‑request workflows",
+      "WebSocket and push‑notification functionality"
+    ],
+    "stack": [
+      "WebSocket",
+      "push notifications",
+      "payment gateway",
+      "hold locks"
+    ],
+    "featured": true,
+    "live": "",
+    "playStore": "",
+    "screenshot": "",
+    "image": ""
+  },
+  {
+    "id": "furniture-erp",
+    "title": "HM Furniture ERP | Coruscate Solutions Private Limited",
+    "category": "Enterprise",
+    "icon": "calculator",
+    "tagline": "ERP modules for master records, purchase, sales, inventory.",
+    "description": "Developed ERP modules for master records, purchase, sales, inventory, attendance, payroll, accounting ledgers, and balance‑sheet reporting.",
+    "highlights": [
+      "ERP modules for master records, purchase, sales, inventory",
+      "Attendance and payroll modules",
+      "Accounting ledgers and financial reporting",
+      "Balance‑sheet reporting"
+    ],
+    "stack": [
+      "ERP",
+      "Accounting",
+      "Payroll",
+      "SQL Server"
+    ],
+    "featured": false,
+    "live": "",
+    "playStore": "",
+    "screenshot": "",
+    "image": ""
+  }
+]

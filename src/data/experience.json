@@ -1,0 +1,81 @@
+[
+  {
+    "company": "Code Alchemy",
+    "role": "Full Stack Developer",
+    "duration": "February 2019 – Present",
+    "location": "Surat, Gujarat, India",
+    "summary": "Architect and deliver cross-platform web, iOS, and Android applications end to end.",
+    "responsibilities": [
+      "Architect and deliver cross-platform web, iOS, and Android applications using React Native, Ionic, Angular, and React.js across multiple product domains.",
+      "Design and build scalable backend services and REST APIs with Node.js, Express.js, TypeScript, PostgreSQL, and MySQL.",
+      "Implement authentication, role-based access control, payment integrations, real-time communication, push notifications, and geolocation workflows.",
+      "Integrate AWS, Firebase, and Supabase services, including database architecture, serverless/Edge Functions, storage, and event-driven processing.",
+      "Build AI-enabled voice, video, and conversational experiences using Tavus, Pipecat, ElevenLabs, and Daily.co.",
+      "Improve database schemas, SQL queries, API performance, caching, and backend processing; support CI/CD, deployments, monitoring, and production troubleshooting.",
+      "Collaborate with product, design, and engineering teams on architecture, code reviews, planning, mentoring, and end-to-end product delivery."
+    ],
+    "stack": [
+      "React",
+      "React Native",
+      "Ionic",
+      "Angular",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Firebase",
+      "Supabase",
+      "AWS",
+      "Tavus",
+      "Pipecat",
+      "ElevenLabs",
+      "Daily.co"
+    ]
+  },
+  {
+    "company": "Coruscate Solutions Private Limited",
+    "role": "Software Developer",
+    "duration": "July 2016 – May 2018",
+    "location": "Surat, Gujarat, India",
+    "summary": "Developed accounting and payroll management software.",
+    "responsibilities": [
+      "Developed and maintained accounting and payroll software supporting business operations and employee management.",
+      "Implemented ERP modules for master data, purchasing, sales, stock and inventory, attendance, payroll, accounting ledgers, and financial reporting.",
+      "Built and maintained transaction, inventory, attendance, salary-processing, and ledger workflows; handled database operations, bug fixes, and application enhancements."
+    ],
+    "stack": [
+      "ERP",
+      "Accounting",
+      "Payroll",
+      "SQL Server"
+    ]
+  },
+  {
+    "company": "B-Ingenious",
+    "role": "Web / Software Developer",
+    "duration": "March 2016 – June 2016",
+    "location": "Vapi, Gujarat, India",
+    "summary": "Developed an e-commerce website.",
+    "responsibilities": [
+      "Developed an e-commerce website using ASP.NET and SQL Server."
+    ],
+    "stack": [
+      "ASP.NET",
+      "SQL Server"
+    ]
+  },
+  {
+    "company": "Softyoug Solutions",
+    "role": "Web Developer",
+    "duration": "July 2014 – January 2016",
+    "location": "Vapi, Gujarat, India",
+    "summary": "Developed and maintained e-commerce, accounting, and CRM websites.",
+    "responsibilities": [
+      "Developed and maintained e-commerce, accounting, and CRM websites."
+    ],
+    "stack": [
+      "ASP.NET",
+      "SQL Server",
+      "CRM"
+    ]
+  }
+]
